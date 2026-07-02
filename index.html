@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zenith Web Solutions — Harshit builds fast, mobile-ready websites for local businesses across North India. Starting at ₹3,000." />
+  <title>Zenith Web Solutions — Harshit | Web Developer, Varanasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <header>
+    <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Zenith Web Solutions — home">
+        Zenith<span class="logo-dot">.</span>
+      </a>
+      <div class="nav-links">
+        <a href="#work"     class="nav-link">Work</a>
+        <a href="work.html" class="nav-link">All Projects</a>
+        <a href="#about"    class="nav-link">About</a>
+        <a href="#services" class="nav-link">Pricing</a>
+        <a href="#contact"  class="nav-link">Contact</a>
+      </div>
+      <!-- ✏️ REPLACE: update your WhatsApp number below (format: 91XXXXXXXXXX) -->
+      <a href="https://wa.me/918933847202?text=Hi%20Harshit!%20I%20want%20to%20discuss%20a%20website%20project."
+         class="nav-cta" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp Me
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="ham-line"></span><span class="ham-line"></span><span class="ham-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <nav>
+      <a href="#work"     class="mobile-link">Work</a>
+      <a href="work.html" class="mobile-link">All Projects</a>
+      <a href="#about"    class="mobile-link">About</a>
+      <a href="#services" class="mobile-link">Pricing</a>
+      <a href="#contact"  class="mobile-link">Contact</a>
+    </nav>
+    <a href="https://wa.me/918933847202?text=Hi%20Harshit!%20I%20want%20to%20discuss%20a%20website%20project."
+       class="mobile-whatsapp" target="_blank" rel="noopener noreferrer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Chat on WhatsApp
+    </a>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner">
+        <div class="hero-eyebrow reveal-up">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Open for projects — Harshit · Varanasi
+        </div>
+        <h1 class="hero-title" id="hero-heading">
+          <span class="hero-line reveal-up delay-1">Websites that</span>
+          <span class="hero-line accent-line reveal-up delay-2">grow your business.</span>
+        </h1>
+        <p class="hero-desc reveal-up delay-3">
+          Zenith Web Solutions builds fast, mobile-ready websites for shops, clinics, restaurants, and local businesses across North India — starting at ₹3,000.
+        </p>
+        <div class="hero-ctas reveal-up delay-4">
+          <a href="#work" class="btn-primary">See My Work</a>
+          <a href="https://wa.me/918933847202?text=Hi%20Harshit!%20I%20want%20to%20discuss%20a%20website%20project."
+             class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp for Quick Quote
+          </a>
+        </div>
+        <div class="hero-trust reveal-up delay-5">
+          <span class="trust-item">✓ Mobile-first design</span>
+          <span class="trust-item">✓ WhatsApp integration</span>
+          <span class="trust-item">✓ Delivered in 5–7 days</span>
+          <span class="trust-item">✓ 100% your files</span>
+        </div>
+      </div>
+
+      <!-- Hero image — shows a real working-developer photo -->
+      <div class="hero-visual reveal-up delay-3">
+        <!--
+          ✏️ IMAGE SLOT — HERO
+          Current: Unsplash stock photo (developer at laptop)
+          To replace: swap the src URL with your own photo or a different Unsplash link
+          Recommended size: 800×600px minimum, landscape
+        -->
+        <div class="hero-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80&auto=format&fit=crop"
+            alt="Web developer writing code on a laptop"
+            class="hero-img"
+            width="800" height="560"
+            loading="eager"
+          />
+          <div class="hero-img-badge">
+            <span class="pulse-dot"></span>
+            Available now
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ PROOF BAR ═══════════ -->
+    <section class="proof-bar" aria-label="Credibility indicators">
+      <div class="proof-inner">
+        <div class="proof-item">
+          <strong>8+</strong>
+          <span>Projects built</span>
+        </div>
+        <div class="proof-divider" aria-hidden="true"></div>
+        <div class="proof-item">
+          <strong>5–7 days</strong>
+          <span>Average delivery</span>
+        </div>
+        <div class="proof-divider" aria-hidden="true"></div>
+        <div class="proof-item">
+          <strong>₹3K–₹15K</strong>
+          <span>Transparent pricing</span>
+        </div>
+        <div class="proof-divider" aria-hidden="true"></div>
+        <div class="proof-item">
+          <strong>North India</strong>
+          <span>Hindi &amp; English sites</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ WORK ═══════════ -->
+    <section class="work" id="work" aria-labelledby="work-heading">
+      <div class="section-header">
+        <p class="section-eyebrow reveal-up">Portfolio</p>
+        <h2 class="section-title reveal-up delay-1" id="work-heading">Work I've built</h2>
+        <p class="section-sub reveal-up delay-2">These are real projects built for practice and demo — each represents a type of client I serve.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: IRONFORGE GYM -->
+        <article class="project-card reveal-up">
+          <div class="project-thumb">
+            <!--
+              ✏️ IMAGE SLOT — PROJECT 1: IRONFORGE GYM
+              Current: Unsplash gym/fitness photo
+              Replace src with a screenshot of the actual live project when ready
+              Recommended: 600×380px, landscape
+            -->
+            <img
+              src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=75&auto=format&fit=crop"
+              alt="IRONFORGE GYM website — gym fitness project"
+              class="project-img"
+              width="600" height="380"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <!--
+                ✏️ LINK SLOT: replace href="#" with the live URL of this project
+                e.g. href="https://ironforge-gym.netlify.app"
+              -->
+              <a href="Gym Website/index.html" class="project-link-btn" target="_blank" rel="noopener noreferrer">
+                View Project ↗
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-type">Gym Website</span>
+              <span class="project-badge demo">Demo Project</span>
+            </div>
+            <h3 class="project-name">IRONFORGE GYM</h3>
+            <p class="project-outcome">Full gym website with membership plans, trainer profiles, and WhatsApp booking. A similar site helped a Dehradun gym owner stop paying ₹500/month for directory listings.</p>
+            <ul class="project-features">
+              <li>Membership pricing page</li>
+              <li>Trainer showcase</li>
+              <li>WhatsApp enquiry button</li>
+              <li>Mobile-first layout</li>
+            </ul>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: SolarVolt -->
+        <article class="project-card reveal-up delay-1">
+          <div class="project-thumb">
+            <!--
+              ✏️ IMAGE SLOT — PROJECT 2: SOLARVOLT
+              Current: Unsplash solar panel photo
+              Replace with project screenshot when live
+            -->
+            <img
+              src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&q=75&auto=format&fit=crop"
+              alt="SolarVolt energy company website"
+              class="project-img"
+              width="600" height="380"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <!-- ✏️ LINK SLOT: replace with live URL -->
+              <a href="Solarvolt/index.html" class="project-link-btn" target="_blank" rel="noopener noreferrer">
+                View Project ↗
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-type">Energy Company</span>
+              <span class="project-badge demo">Demo Project</span>
+            </div>
+            <h3 class="project-name">SolarVolt</h3>
+            <p class="project-outcome">Corporate site for a solar panel dealer with an ROI calculator and lead form. Solar dealers in Meerut and Agra need exactly this to stop losing leads to WhatsApp screenshots.</p>
+            <ul class="project-features">
+              <li>Product showcase</li>
+              <li>ROI savings calculator</li>
+              <li>Lead enquiry form</li>
+              <li>Google Maps embed</li>
+            </ul>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: Haveli Rasoi -->
+        <article class="project-card reveal-up delay-2">
+          <div class="project-thumb">
+            <!--
+              ✏️ IMAGE SLOT — PROJECT 3: HAVELI RASOI
+              Current: Unsplash Indian restaurant / food photo
+              Replace with project screenshot when live
+            -->
+            <img
+              src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&q=75&auto=format&fit=crop"
+              alt="Haveli Rasoi heritage restaurant website"
+              class="project-img"
+              width="600" height="380"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <!-- ✏️ LINK SLOT: replace with live URL -->
+              <a href="Haveli Rasoi/index.html" class="project-link-btn" target="_blank" rel="noopener noreferrer">
+                View Project ↗
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-top">
+              <span class="project-type">Restaurant</span>
+              <span class="project-badge demo">Demo Project</span>
+            </div>
+            <h3 class="project-name">Haveli Rasoi</h3>
+            <p class="project-outcome">Heritage restaurant website for a Varanasi dhaba — menu display, story section, and WhatsApp table booking. Replaces Zomato dependency for direct bookings.</p>
+            <ul class="project-features">
+              <li>Menu with photos</li>
+              <li>Heritage story section</li>
+              <li>WhatsApp table booking</li>
+              <li>Hindi + English content</li>
+            </ul>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JS</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── "View All Work" card — links to work.html ── -->
+        <article class="project-card project-card--all reveal-up delay-3">
+          <a href="work.html" class="all-work-link" aria-label="View all projects by Zenith Web Solutions">
+            <div class="all-work-inner">
+              <div class="all-work-icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              </div>
+              <h3>See All My Work</h3>
+              <p>Browse every project — gyms, restaurants, clinics, schools and more. Updated as I build new sites.</p>
+              <span class="all-work-cta">
+                View Full Portfolio
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+      </div><!-- /projects-grid -->
+
+      <!-- "Also build for" chips -->
+      <div class="also-build reveal-up">
+        <p class="also-label">I also build for:</p>
+        <div class="also-chips">
+          <span>Coaching centres</span>
+          <span>Medical clinics</span>
+          <span>Govt. CSC portals</span>
+          <span>Wedding planners</span>
+          <span>Clothes shops</span>
+          <span>Travel agents</span>
+          <span>CA / advocates</span>
+          <span>NGOs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ABOUT ═══════════ -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="about-inner">
+        <div class="about-left reveal-up">
+          <p class="section-eyebrow">About Me</p>
+          <h2 class="section-title" id="about-heading">Hi, I'm Harshit — a developer who understands <em>your</em> market</h2>
+          <p class="about-bio">
+            I'm a final-year engineering student from North India running Zenith Web Solutions. I build websites using HTML, CSS, and JavaScript — no drag-and-drop builders, no bloated WordPress themes. Every site I deliver is clean code you own forever.
+          </p>
+          <p class="about-bio">
+            I understand that a kirana owner in Muzaffarnagar doesn't need a fancy agency — they need a fast mobile site that shows up on Google, has a WhatsApp button, and costs less than a month's advertising spend. That's exactly what I build.
+          </p>
+          <div class="about-values">
+            <div class="value-item">
+              <span class="value-icon" aria-hidden="true">📱</span>
+              <div>
+                <strong>Mobile-first always</strong>
+                <p>70%+ of North Indian web traffic is mobile. Every site I build looks perfect on any phone.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-icon" aria-hidden="true">💬</span>
+              <div>
+                <strong>WhatsApp is primary</strong>
+                <p>I integrate WhatsApp chat buttons so your customers can reach you instantly — no forms needed.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-icon" aria-hidden="true">⚡</span>
+              <div>
+                <strong>Fast on 4G &amp; below</strong>
+                <p>Optimised for real Indian internet speeds. No heavy images or slow plugins.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-right reveal-up delay-2">
+          <!-- Photo card -->
+          <div class="about-photo-card">
+            <!--
+              ✏️ IMAGE SLOT — YOUR PHOTO
+              Current: Unsplash professional developer stock photo
+              REPLACE THIS with your own photo.
+              Recommended: portrait crop, 400×480px minimum
+              Just change the src to your photo file name, e.g. src="images/harshit.jpg"
+            -->
+            <img
+              src="IMG-20260630-WA0004.jpg"
+              alt="Harshit — founder of Zenith Web Solutions"
+              class="about-photo"
+              width="400" height="500"
+              loading="lazy"
+            />
+            <div class="about-photo-info">
+              <strong>Harshit</strong>
+              <span>Founder, Zenith Web Solutions</span>
+              <span class="about-location">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Varanasi · Open to remote
+              </span>
+            </div>
+          </div>
+          <!-- Skills card -->
+          <div class="skills-card">
+            <p class="skills-title">Technical Skills</p>
+            <div class="skill-rows">
+              <div class="skill-row">
+                <div class="skill-info"><span>HTML &amp; CSS</span><span class="skill-pct">90%</span></div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="HTML and CSS 90%">
+                  <div class="skill-fill" data-width="90"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-info"><span>JavaScript</span><span class="skill-pct">72%</span></div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript 72%">
+                  <div class="skill-fill" data-width="72"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-info"><span>Responsive Design</span><span class="skill-pct">88%</span></div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Responsive Design 88%">
+                  <div class="skill-fill" data-width="88"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-info"><span>UI / Visual Design</span><span class="skill-pct">78%</span></div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="UI Design 78%">
+                  <div class="skill-fill" data-width="78"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-info"><span>Deployment (Netlify)</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Deployment 80%">
+                  <div class="skill-fill" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+            <div class="skills-note">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+              Honest self-assessment — I'm a student actively learning.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ SERVICES & PRICING ═══════════ -->
+    <section class="services" id="services" aria-labelledby="services-heading">
+      <div class="section-header">
+        <p class="section-eyebrow reveal-up">Services &amp; Pricing</p>
+        <h2 class="section-title reveal-up delay-1" id="services-heading">What I offer — and what it costs</h2>
+        <p class="section-sub reveal-up delay-2">No hidden charges. No monthly subscriptions. You pay once and own everything.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card reveal-up">
+          <div class="pricing-top">
+            <span class="pricing-icon" aria-hidden="true">🏪</span>
+            <h3>Basic Business Site</h3>
+            <div class="pricing-price"><span class="price-amount">₹3,000</span><span class="price-note">one-time</span></div>
+          </div>
+          <ul class="pricing-features" role="list">
+            <li>3–4 page website</li><li>Mobile-friendly design</li><li>WhatsApp button</li>
+            <li>Google Maps embed</li><li>Contact form</li><li>Free hosting setup (Netlify)</li>
+          </ul>
+          <p class="pricing-who">Best for: Shops, small clinics, tuition centres</p>
+          <a href="https://wa.me/918933847202?text=Hi%20Harshit!%20I%20want%20the%20Basic%20Business%20Site%20package." class="pricing-cta" target="_blank" rel="noopener noreferrer">Get a Quote</a>
+        </div>
+        <div class="pricing-card featured reveal-up delay-1">
+          <div class="pricing-badge">Most Popular</div>
+          <div class="pricing-top">
+            <span class="pricing-icon" aria-hidden="true">🏢</span>
+            <h3>Professional Site</h3>
+            <div class="pricing-price"><span class="price-amount">₹7,000</span><span class="price-note">one-time</span></div>
+          </div>
+          <ul class="pricing-features" role="list">
+            <li>5–7 pages</li><li>Custom animations</li><li>Image gallery / portfolio</li>
+            <li>WhatsApp + email enquiry</li><li>Hindi / English bilingual</li>
+            <li>Basic SEO setup</li><li>2 rounds of revisions</li>
+          </ul>
+          <p class="pricing-who">Best for: Restaurants, coaching institutes, salons</p>
+          <a href="https://wa.me/918933847202?text=Hi%20Harshit!%20I%20want%20the%20Professional%20Site%20package." class="pricing-cta" target="_blank" rel="noopener noreferrer">Get a Quote</a>
+        </div>
+        <div class="pricing-card reveal-up delay-2">
+          <div class="pricing-top">
+            <span class="pricing-icon" aria-hidden="true">🚀</span>
+            <h3>Premium / Custom</h3>
+            <div class="pricing-price"><span class="price-amount">₹12,000+</span><span class="price-note">one-time</span></div>
+          </div>
+          <ul class="pricing-features" role="list">
+            <li>Everything in Professional</li><li>Online booking / forms</li><li>Product catalogue</li>
+            <li>Multi-language support</li><li>Advanced animations</li>
+            <li>Priority 3-day delivery</li><li>3 months of free edits</li>
+          </ul>
+          <p class="pricing-who">Best for: Hotels, real estate, corporates, NGOs</p>
+          <a href="https://wa.me/918933847202?text=Hi%20Harshit!%20I%20want%20the%20Premium%20Custom%20package." class="pricing-cta" target="_blank" rel="noopener noreferrer">Get a Quote</a>
+        </div>
+      </div>
+      <p class="pricing-footer reveal-up">Not sure which fits?
+        <a href="https://wa.me/918933847202?text=Hi%20Harshit!%20I%20need%20help%20choosing%20a%20package." target="_blank" rel="noopener noreferrer">Message me on WhatsApp and I'll suggest the right one.</a>
+      </p>
+    </section>
+
+    <!-- ═══════════ PROCESS ═══════════ -->
+    <section class="process" aria-labelledby="process-heading">
+      <div class="section-header">
+        <p class="section-eyebrow reveal-up">How It Works</p>
+        <h2 class="section-title reveal-up delay-1" id="process-heading">From first message to live website</h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal-up"><div class="step-icon" aria-hidden="true">💬</div><h3>1. We talk on WhatsApp</h3><p>Tell me about your business, pages you need, and any examples you like. Takes 10 minutes.</p></div>
+        <div class="step-arrow" aria-hidden="true">→</div>
+        <div class="process-step reveal-up delay-1"><div class="step-icon" aria-hidden="true">🎨</div><h3>2. I design &amp; build</h3><p>I send you a first look within 2–3 days for feedback before finalising everything.</p></div>
+        <div class="step-arrow" aria-hidden="true">→</div>
+        <div class="process-step reveal-up delay-2"><div class="step-icon" aria-hidden="true">✏️</div><h3>3. You review</h3><p>Ask for changes. Two free revision rounds — no extra charge for reasonable edits.</p></div>
+        <div class="step-arrow" aria-hidden="true">→</div>
+        <div class="process-step reveal-up delay-3"><div class="step-icon" aria-hidden="true">🌐</div><h3>4. Your site goes live</h3><p>I deploy the site and hand over all your files. Payment only after you're happy.</p></div>
+      </div>
+    </section>
+
+    <!-- ═══════════ WHY ME ═══════════ -->
+    <section class="why-me" aria-labelledby="why-heading">
+      <div class="why-inner">
+        <div class="why-left reveal-up">
+          <p class="section-eyebrow">Why Choose Zenith</p>
+          <h2 class="section-title" id="why-heading">What makes working with me different</h2>
+        </div>
+        <div class="why-right">
+          <div class="why-item reveal-up"><div class="why-check" aria-hidden="true">✓</div><div><strong>You own everything — no lock-in</strong><p>I hand over all HTML, CSS, and JS files. Host anywhere, give to any developer later. No subscriptions.</p></div></div>
+          <div class="why-item reveal-up delay-1"><div class="why-check" aria-hidden="true">✓</div><div><strong>I speak your customer's language</strong><p>Hindi and English content, WhatsApp-native flows, UPI QR support — built for India, not copied from abroad.</p></div></div>
+          <div class="why-item reveal-up delay-2"><div class="why-check" aria-hidden="true">✓</div><div><strong>Payment after you're satisfied</strong><p>50% upfront, rest after you approve the final site. Zero risk for you.</p></div></div>
+          <div class="why-item reveal-up delay-3"><div class="why-check" aria-hidden="true">✓</div><div><strong>Fast, honest communication</strong><p>I reply on WhatsApp within the hour during work hours. No ghosting, no vague updates.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ FAQ ═══════════ -->
+    <section class="faq" aria-labelledby="faq-heading">
+      <div class="section-header">
+        <p class="section-eyebrow reveal-up">FAQ</p>
+        <h2 class="section-title reveal-up delay-1" id="faq-heading">Common questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal-up"><button class="faq-q" aria-expanded="false"><span>Do I need to know anything technical?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a" hidden><p>Not at all. Just tell me what your business does, who your customers are, and what you want people to do on your site. I handle everything else.</p></div></div>
+        <div class="faq-item reveal-up delay-1"><button class="faq-q" aria-expanded="false"><span>Will my site work on a ₹8,000 phone?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a" hidden><p>Yes. Every site I build is tested on low-end Android phones and 4G/3G connections. Your customers won't be frustrated waiting for pages to load.</p></div></div>
+        <div class="faq-item reveal-up delay-2"><button class="faq-q" aria-expanded="false"><span>What if I want changes after the site is live?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a" hidden><p>Small content updates (text, phone numbers, photos) are free for 30 days after launch. Bigger changes are quoted separately at fair rates.</p></div></div>
+        <div class="faq-item reveal-up delay-3"><button class="faq-q" aria-expanded="false"><span>How do I pay?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a" hidden><p>UPI (GPay, PhonePe, Paytm) or bank transfer. 50% to start, 50% on final approval. I'll never ask for full payment upfront.</p></div></div>
+        <div class="faq-item reveal-up delay-4"><button class="faq-q" aria-expanded="false"><span>Will my website show up on Google?</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a" hidden><p>I set up basic on-page SEO — page titles, meta descriptions, and speed optimisation. For Professional and Premium packages, I also set up Google Search Console.</p></div></div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CONTACT ═══════════ -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-inner">
+        <div class="contact-left reveal-up">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 class="contact-title" id="contact-heading">Let's talk about your website</h2>
+          <p class="contact-sub">The fastest way to reach me is WhatsApp. I typically reply within an hour.</p>
+          <a href="https://wa.me/918933847202?text=Hi%20Harshit!%20I%20want%20to%20discuss%20a%20website%20project."
+             class="wa-primary-btn" target="_blank" rel="noopener noreferrer">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Open WhatsApp Chat
+          </a>
+          <div class="contact-alt">
+            <p>Prefer email?</p>
+            <!-- ✏️ REPLACE: your real email address -->
+            <a href="mailto:zenithup.web@gmail.com" class="contact-email">zenithup.web@gmail.com</a>
+          </div>
+          <div class="contact-note">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+            I'm a student — I may not always reply instantly but I will get back within 24 hours.
+          </div>
+        </div>
+        <div class="contact-right reveal-up delay-2">
+          <div class="contact-form-container">
+            <p class="form-title">Or send a message here</p>
+            <form class="contact-form" name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" novalidate>
+              <input type="hidden" name="form-name" value="contact" />
+              <p style="display:none;"><label>Don't fill: <input name="bot-field" /></label></p>
+              <div class="form-group">
+                <label for="f-name">Your Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="f-name" name="name" placeholder="Ramesh Gupta" autocomplete="name" required />
+                <span class="field-error" id="name-error" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="f-phone">WhatsApp / Phone <span aria-hidden="true">*</span></label>
+                <input type="tel" id="f-phone" name="phone" placeholder="9876543210" autocomplete="tel" required />
+                <span class="field-error" id="phone-error" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="f-business">Type of Business</label>
+                <select id="f-business" name="business-type">
+                  <option value="">Select your business type...</option>
+                  <option>Shop / Retail</option><option>Restaurant / Dhaba</option>
+                  <option>Clinic / Hospital</option><option>Coaching / School</option>
+                  <option>Real Estate</option><option>Salon / Spa</option><option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="f-message">What do you need?</label>
+                <textarea id="f-message" name="message" rows="3" placeholder="Tell me briefly what you're looking for..."></textarea>
+              </div>
+              <button type="submit" class="form-submit" id="submitBtn">
+                <span id="submitText">Send Message</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">Zenith<span class="logo-dot">.</span></span>
+          <p>Zenith Web Solutions — building the web for businesses across North India.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#work">Work</a>
+          <a href="work.html">All Projects</a>
+          <a href="#about">About</a>
+          <a href="#services">Pricing</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a href="https://wa.me/918933847202?text=Hi%20Harshit!%20I%20want%20to%20discuss%20a%20website%20project."
+           class="footer-wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Harshit">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Zenith Web Solutions · Harshit. All rights reserved.</p>
+        <p>Made with care in North India 🇮🇳</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

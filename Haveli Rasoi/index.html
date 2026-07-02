@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Haveli Rasoi – Authentic UP Cuisine</title>
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="menuClose">✕</button>
+  <a href="#about" onclick="closeMobileMenu()">हमारे बारे में</a>
+  <a href="#menu" onclick="closeMobileMenu()">मेनू</a>
+  <a href="#experience" onclick="closeMobileMenu()">अनुभव</a>
+  <a href="#gallery" onclick="closeMobileMenu()">गैलरी</a>
+  <a href="#reservation" onclick="closeMobileMenu()">आरक्षण</a>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">Haveli <span>Rasoi</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reservation" class="nav-reserve">Reserve a Table</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="openMobileMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-dots"></div>
+  <div class="hero-ring"></div>
+  <div class="hero-content">
+    <div class="hero-tag">Since 1987 &nbsp;·&nbsp; Varanasi, Uttar Pradesh</div>
+    <h1 class="hero-title">
+      Haveli<br>
+      <em>Rasoi</em>
+    </h1>
+    <p class="hero-desc">
+      जहाँ हर निवाले में माँ के हाथों का स्वाद है —<br>
+      Where every bite carries the warmth of tradition and the soul of Awadhi kitchens.
+    </p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn-primary"><span>Explore Our Menu</span></a>
+      <a href="#reservation" class="btn-outline">Book a Table</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Scroll to discover
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track" id="marqueeTrack">
+    <span class="marquee-item">Litti Chokha <span>✦</span></span>
+    <span class="marquee-item">Dum Biryani <span>✦</span></span>
+    <span class="marquee-item">Baati Churma <span>✦</span></span>
+    <span class="marquee-item">Tehri <span>✦</span></span>
+    <span class="marquee-item">Malaiyo <span>✦</span></span>
+    <span class="marquee-item">Nihari <span>✦</span></span>
+    <span class="marquee-item">Bedai Sabzi <span>✦</span></span>
+    <span class="marquee-item">Kulfi Falooda <span>✦</span></span>
+    <span class="marquee-item">Aloo Kachori <span>✦</span></span>
+    <span class="marquee-item">Shahi Tukda <span>✦</span></span>
+    <span class="marquee-item">Litti Chokha <span>✦</span></span>
+    <span class="marquee-item">Dum Biryani <span>✦</span></span>
+    <span class="marquee-item">Baati Churma <span>✦</span></span>
+    <span class="marquee-item">Tehri <span>✦</span></span>
+    <span class="marquee-item">Malaiyo <span>✦</span></span>
+    <span class="marquee-item">Nihari <span>✦</span></span>
+    <span class="marquee-item">Bedai Sabzi <span>✦</span></span>
+    <span class="marquee-item">Kulfi Falooda <span>✦</span></span>
+    <span class="marquee-item">Aloo Kachori <span>✦</span></span>
+    <span class="marquee-item">Shahi Tukda <span>✦</span></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-text reveal">
+    <div class="section-label">Our Story</div>
+    <h2 class="section-title">Rooted in the Heart of <em>Awadh</em></h2>
+    <p>Founded in 1987 on the ghats of Varanasi, Haveli Rasoi began as a modest family kitchen where our Nani prepared centuries-old recipes passed down through seven generations of Awadhi cooks. What started as hospitality became a legacy.</p>
+    <p>Today we celebrate the full breadth of Uttar Pradesh cuisine — from the slow-cooked Lucknowi dum pukht to the earthy litti-chokha of Purvanchal, from Mathura's peda to Agra's petha. Every dish is a pilgrimage.</p>
+    <div class="about-stats">
+      <div class="stat-item reveal reveal-delay-1">
+        <span class="stat-num">37+</span>
+        <span class="stat-desc">Years of Heritage</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <span class="stat-num">120+</span>
+        <span class="stat-desc">Dishes on Menu</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <span class="stat-num">4.9★</span>
+        <span class="stat-desc">Google Rating</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-1">
+        <span class="stat-num">50k+</span>
+        <span class="stat-desc">Happy Guests</span>
+      </div>
+    </div>
+  </div>
+  <div class="about-visual reveal reveal-delay-2">
+    <div class="about-img-frame">
+      <div class="about-img-placeholder">
+        <span class="dp-icon">🏛️</span>
+        <p>The Heritage Haveli</p>
+      </div>
+    </div>
+    <div class="about-badge">
+      <span>UP</span>
+      <span>Authentic</span>
+    </div>
+    <div class="about-frame-deco"></div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <div class="menu-header reveal">
+    <div class="section-label" style="justify-content:center">Our Menu</div>
+    <h2 class="section-title">Taste the <em>Soul of UP</em></h2>
+    <div class="menu-ornament">
+      <div class="ornament-line"></div>
+      <div class="ornament-diamond"></div>
+      <div class="ornament-line"></div>
+    </div>
+  </div>
+  <div class="menu-tabs" id="menuTabs">
+    <button class="menu-tab active" data-tab="starters">Starters</button>
+    <button class="menu-tab" data-tab="mains">Main Course</button>
+    <button class="menu-tab" data-tab="breads">Breads & Rice</button>
+    <button class="menu-tab" data-tab="sweets">Sweets & Drinks</button>
+  </div>
+  <div class="menu-grid" id="menuGrid"></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="experience" id="experience">
+  <div style="text-align:center" class="reveal">
+    <div class="section-label" style="justify-content:center;color:var(--turmeric)">
+      <span style="background:var(--turmeric);width:28px;height:1px;display:block"></span>
+      Why Haveli Rasoi
+    </div>
+    <h2 class="section-title" style="color:var(--ivory)">An <em>Unforgettable</em> Experience</h2>
+  </div>
+  <div class="experience-grid reveal reveal-delay-1">
+    <div class="exp-item">
+      <span class="exp-icon">🏺</span>
+      <div class="exp-title">Heirloom Recipes</div>
+      <p class="exp-desc">Our recipes are sourced from hand-written dastarkhwan scrolls, preserved by our family's head cooks across three centuries of Nawabi kitchens.</p>
+    </div>
+    <div class="exp-item">
+      <span class="exp-icon">🔥</span>
+      <div class="exp-title">Dum Pukht Method</div>
+      <p class="exp-desc">We slow-cook in sealed handi pots over charcoal for hours — the way the Nawabs of Lucknow demanded their feasts be prepared.</p>
+    </div>
+    <div class="exp-item">
+      <span class="exp-icon">🌿</span>
+      <div class="exp-title">Farm-Fresh Ingredients</div>
+      <p class="exp-desc">Every morning, our produce arrives from partner farms in Allahabad, Kanpur, and the Ganga plains — no cold-chain, no compromise.</p>
+    </div>
+    <div class="exp-item">
+      <span class="exp-icon">🪔</span>
+      <div class="exp-title">Haveli Ambiance</div>
+      <p class="exp-desc">Dine beneath hand-painted frescoes, flickering diyas, and the gentle strains of thumri — our space is itself a piece of heritage.</p>
+    </div>
+    <div class="exp-item">
+      <span class="exp-icon">👨‍🍳</span>
+      <div class="exp-title">Master Ustads</div>
+      <p class="exp-desc">Our head chefs are trained Ustad Bawarchi — culinary masters who carry the living tradition of the Awadhi court kitchen.</p>
+    </div>
+    <div class="exp-item">
+      <span class="exp-icon">🎋</span>
+      <div class="exp-title">Private Dining</div>
+      <p class="exp-desc">Host celebrations in our jharoka-style private rooms, adorned with jali screens and lit by brass lanterns, for up to 40 guests.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="reveal">
+    <div class="section-label">Gallery</div>
+    <h2 class="section-title">A Feast for <em>the Eyes</em></h2>
+  </div>
+  <div class="gallery-grid reveal reveal-delay-1">
+    <div class="gallery-item">
+      <div class="gallery-placeholder">
+        <div class="gallery-placeholder-inner">🍛</div>
+        <div class="gallery-overlay"><span>Dum Biryani Ceremony</span></div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder">
+        <div class="gallery-placeholder-inner">🏛️</div>
+        <div class="gallery-overlay"><span>The Haveli Interior</span></div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder">
+        <div class="gallery-placeholder-inner">🪔</div>
+        <div class="gallery-overlay"><span>Evening Ambiance</span></div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder">
+        <div class="gallery-placeholder-inner">🍮</div>
+        <div class="gallery-overlay"><span>Malaiyo Dessert</span></div>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder">
+        <div class="gallery-placeholder-inner">👨‍🍳</div>
+        <div class="gallery-overlay"><span>Our Master Chef</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="reveal">
+    <div class="section-label" style="justify-content:center">Guest Stories</div>
+    <h2 class="section-title">What Our <em>Guests Say</em></h2>
+  </div>
+  <div class="testi-slider reveal reveal-delay-1">
+    <div class="testi-card active">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Haveli Rasoi transported me straight to the lanes of Hazratganj. The Galouti Kebabs simply melted — I've eaten at restaurants across the country and nothing comes close to this authenticity."</p>
+      <div class="testi-author">Priya Srivastava</div>
+      <div class="testi-role">Food Blogger, Lucknow</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Celebrating our anniversary here was magical. The Dum Biryani arrived in a sealed handi, the aroma when it opened… that moment alone was worth every rupee. True heritage dining."</p>
+      <div class="testi-author">Arjun & Meera Gupta</div>
+      <div class="testi-role">Anniversary Guests, Kanpur</div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"As someone who grew up in Allahabad eating Bedai-Sabzi every Sunday, I was moved to tears by Haveli Rasoi's version. The masala, the texture — it was exactly like childhood."</p>
+      <div class="testi-author">Prof. Rajan Misra</div>
+      <div class="testi-role">Guest from Prayagraj</div>
+    </div>
+  </div>
+  <div class="testi-dots" id="testiDots">
+    <button class="testi-dot active" data-idx="0"></button>
+    <button class="testi-dot" data-idx="1"></button>
+    <button class="testi-dot" data-idx="2"></button>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section class="reservation" id="reservation">
+  <div class="reservation-inner">
+    <div class="reservation-info reveal">
+      <div class="section-label">Find Us</div>
+      <h2 class="section-title">Reserve Your <em>Table</em></h2>
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-value">12, Dashashwamedh Ghat Road<br>Varanasi, Uttar Pradesh – 221001</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+91 98765 43210</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <div class="contact-label">Hours</div>
+            <div class="contact-value">Lunch: 12:00 – 3:30 PM<br>Dinner: 7:00 – 11:00 PM</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">namaste@havelirasoi.in</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal reveal-delay-2">
+      <form class="reservation-form" onsubmit="handleReservation(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-input" placeholder="आपका नाम" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone</label>
+            <input type="tel" class="form-input" placeholder="+91 XXXXX XXXXX" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Date</label>
+            <input type="date" class="form-input" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Time</label>
+            <select class="form-select form-input">
+              <option value="">Select Time</option>
+              <option>12:00 PM</option>
+              <option>12:30 PM</option>
+              <option>1:00 PM</option>
+              <option>1:30 PM</option>
+              <option>7:00 PM</option>
+              <option>7:30 PM</option>
+              <option>8:00 PM</option>
+              <option>8:30 PM</option>
+              <option>9:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Number of Guests</label>
+          <select class="form-select form-input">
+            <option>1 Guest</option>
+            <option selected>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5–8 Guests</option>
+            <option>9–15 Guests</option>
+            <option>Large Event (15+)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Special Requests</label>
+          <textarea class="form-textarea" placeholder="Anniversary, dietary needs, private room..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Confirm Reservation →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand-name">Haveli <span>Rasoi</span></div>
+      <div class="footer-tagline">Flavours of Uttar Pradesh, Forever</div>
+      <div class="footer-social">
+        <a href="#" class="social-btn">f</a>
+        <a href="#" class="social-btn">in</a>
+        <a href="#" class="social-btn">▶</a>
+        <a href="#" class="social-btn">◉</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navigate</div>
+      <ul class="footer-links">
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reservation">Reservations</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Cuisine</div>
+      <ul class="footer-links">
+        <li><a href="#menu">Awadhi</a></li>
+        <li><a href="#menu">Banarasi</a></li>
+        <li><a href="#menu">Purvanchali</a></li>
+        <li><a href="#menu">Mathura Sweets</a></li>
+        <li><a href="#menu">Seasonal Specials</a></li>
+      </ul>
+    </div>
+    <div class="footer-hours">
+      <div class="footer-col-title">Hours</div>
+      <p><strong>Mon – Fri</strong><br>12 PM – 3:30 PM &amp; 7 PM – 11 PM</p>
+      <p style="margin-top:0.8rem"><strong>Sat – Sun</strong><br>11 AM – 4 PM &amp; 6:30 PM – 11:30 PM</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 Haveli Rasoi. All rights reserved. Varanasi, UP.</div>
+    <div class="footer-made">Crafted with <span>❤</span> for the soul of Uttar Pradesh</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
